@@ -214,11 +214,11 @@
     "test:e2e:headed": "npm run build && playwright test --headed"
   },
   "devDependencies": {
-    "@types/node": "26.6.4",
-    "@types/vscode": "1.85.0",
-    "@playwright/test": "1.64.0",
-    "@vscode/test-electron": "3.1.0",
-    "@vscode/vsce": "4.0.0",
+    "@types/node": "26.6.12",
+    "@types/vscode": "1.150.0",
+    "@playwright/test": "1.66.0",
+    "@vscode/test-electron": "4.0.0",
+    "@vscode/vsce": "4.1.1",
     "esbuild": "0.28.2",
     "typescript": "7.0.2"
   }
